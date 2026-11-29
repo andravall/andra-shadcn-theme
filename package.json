@@ -1,0 +1,34 @@
+{
+  "name": "andra-shadcn-theme",
+  "displayName": "Andra Shadcn Theme (Unofficial Reconstruction)",
+  "description": "Unofficial VS Code color theme reconstructed from two Instagram videos; not the creator's original configuration.",
+  "version": "1.0.0",
+  "publisher": "andra-local",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andravall/andra-shadcn-theme.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Andra Shadcn Theme (Unofficial Reconstruction)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/andra-shadcn-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "4.1.0"
+  }
+}

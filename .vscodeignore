@@ -1,0 +1,10 @@
+.git/**
+.gitignore
+.vscode/**
+.vscode-test/**
+node_modules/**
+package-lock.json
+*.vsix
+*.zip
+*.ZIP
+assets/preview.png

@@ -1,0 +1,28 @@
+{
+  "manifestVersion": 2,
+  "id": "andra-shadcn-theme",
+  "name": "Andra Shadcn Theme",
+  "version": "1.0.0",
+  "description": "Dark Orca app and terminal theme adapted from Andra Shadcn Theme for VS Code.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "andra-shadcn-theme-dark",
+        "title": "Andra Shadcn Theme",
+        "path": "themes/dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "andra-shadcn-theme-dark",
+        "title": "Andra Shadcn Theme",
+        "path": "terminal/dark.json"
+      }
+    ]
+  },
+  "license": "MIT"
+}
