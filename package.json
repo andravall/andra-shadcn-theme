@@ -1,7 +1,7 @@
 {
   "name": "andra-shadcn-theme",
-  "displayName": "Andra Shadcn Theme (Unofficial Reconstruction)",
-  "description": "Unofficial VS Code color theme reconstructed from two Instagram videos; not the creator's original configuration.",
+  "displayName": "Andra Shadcn Theme",
+  "description": "Dark charcoal Visual Studio Code color theme with electric lime, warm orange, purple, and cyan accents.",
   "version": "1.0.0",
   "publisher": "andra-local",
   "license": "MIT",
